@@ -38,3 +38,4 @@ summary{cursor:pointer;font-weight:700}details p{color:var(--mute);margin:.5rem 
 .btn.alt{background:transparent;color:var(--bg)!important;border:1.5px solid var(--bg)}
 footer{max-width:1000px;margin:0 auto;padding:2rem 5vw 3rem;font-size:.85rem;color:var(--mute)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.eg{font-size:.92rem;color:var(--mute);border-top:1px dashed var(--line);padding-top:.6rem}.srcs{padding-left:1.2rem;font-size:.92rem}.tabs button{font-size:.95rem}
